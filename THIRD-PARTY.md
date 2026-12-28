@@ -20,7 +20,7 @@ remain under their own terms.
 Several images contain binary firmware owned by Intel, Lenovo, HP, Libretrend,
 NVIDIA and others: Intel flash descriptor, ME, GbE, FSP, memory reference code,
 microcode, VGA option ROMs and embedded controller data. This includes
-`t480s/Original/bios.rom` (Lenovo stock firmware), `lt1000/` (Libretrend backup)
+`lt1000/` (Libretrend backup)
 and the blobs in `x201/`. All rights belong to their respective owners. No
 permission to redistribute them is granted here.
 
