@@ -18,3 +18,9 @@ All of them are provided with vgarom enabled and with the Intel_ME disabled.
 Explore the wiki and happy hacking.
 
 ![bootsplash](bootsplash6.jpg?raw=true)
+
+## License
+
+The original documentation and scripts are released under the [MIT license](LICENSE).
+ROM images, vendor firmware and third-party tools are **not** covered by it: see
+[THIRD-PARTY.md](THIRD-PARTY.md).
